@@ -7,13 +7,12 @@
 
 ### 对照表
 
-| js方法 | java方法 | 备注 |
+| js方法 | java方法 | 
 | --- | --- | --- |
-| JsPosedBridge.log(Object) | XposedBridge.log(String) | String.valueOf(object) |
+| JsPosedBridge.log(Object) | XposedBridge.log(String) | 
 | JsPosedBridge.log(Throwable) | XposedBridge.log(Throwable) |  |
-| JsPosedBridge.getXposedVersion() | XposedBridge.getXposedVersion() |  |
-| JsPosedBridge.hookAllMethods(String hookClass, String methodName, Function beforeCall, Function afterCall) | XposedBridge.hookAllMethods(Class, methodName,callback) |  |
-| JsPosedBridge.hookAllConstructors(String hookClass, Function beforeCall, Function afterCall) | XposedBridge.hookAllConstructors(Class,callback) |  |
-|  |  |  |
+| JsPosedBridge.getXposedVersion() | XposedBridge.getXposedVersion() |  
+| JsPosedBridge.hookAllMethods(String hookClass, String methodName, Function beforeCall, Function afterCall) | XposedBridge.hookAllMethods(Class, methodName,callback) |  | JsPosedBridge.hookAllConstructors(String hookClass, Function beforeCall, Function afterCall) | XposedBridge.hookAllConstructors(Class,callback) |  
+
 
 
