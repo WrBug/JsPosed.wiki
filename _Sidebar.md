@@ -10,3 +10,7 @@
 
 [03. 扩展Js方法](https://github.com/WrBug/JsPosed/wiki/03.-%E6%89%A9%E5%B1%95Js%E6%96%B9%E6%B3%95)
 
+### 方法对照表
+
+[JsPosedBridge](JsPosedBridge)
+
