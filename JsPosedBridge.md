@@ -8,7 +8,7 @@
 ### 对照表
 
 | js方法 | java方法 | 
-| --- | --- | --- |
+| --- | --- | 
 | JsPosedBridge.log(Object) | XposedBridge.log(String) | 
 | JsPosedBridge.log(Throwable) | XposedBridge.log(Throwable) |  |
 | JsPosedBridge.getXposedVersion() | XposedBridge.getXposedVersion() |  
