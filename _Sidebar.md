@@ -12,6 +12,21 @@
 
 ### 方法对照表
 
+[Env](Env)
+
 [JsPosedBridge](JsPosedBridge)
 
 [JsPosedHelpers](JsPosedHelpers)
+
+[JsView](JsView)
+
+[JsViewGroup](JsViewGroup)
+
+[JsTextView](JsTextView)
+
+[JsCompoundButton](JsCompoundButton)
+
+[JsActivity](JsActivity)
+
+[JsContext](JsContext)
+
